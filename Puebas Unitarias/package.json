@@ -1,0 +1,8 @@
+{
+  "name": "puebas-unitarias",
+  "version": "1.0.0",
+  "main": "triangle.js",
+  "scripts": {
+    "test": "jest"
+  }
+}
